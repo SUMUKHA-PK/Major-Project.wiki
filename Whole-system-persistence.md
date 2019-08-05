@@ -13,4 +13,4 @@ Systems (ASPLOS)
 claim is WSP is 13x better than above.
 * Main motivation is to persist data from the DB in large servers. 
 * They only mention "Power Outages", this is different from a Disk breakdown as there is no hardware to PUSH it to the NVM technically.
-* 
+* Battery-backed NVRAMS, SCM (PCM), Battery-free NVDIMMs are the debated memory alternatives. First obviously requires batteries, second is not yet ready for production and third is the proposed one. The latter has a FLASH and a DRAM which when signalled all the data from the DRAM (which only exists here) to the FLASH.
